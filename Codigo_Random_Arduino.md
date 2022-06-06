@@ -1,0 +1,1 @@
+Este código lo único que hace es generar un número random para realizar la secuencia de colores que iras siguiendo.
