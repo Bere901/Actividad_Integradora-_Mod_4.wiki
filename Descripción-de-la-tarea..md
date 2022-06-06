@@ -1,0 +1,3 @@
+Desarrollar un programa en la raspberry que incluya los elementos vistos en el módulo: UART, I2C, GPIO, PyQt (sonidos .wav y MP3). Hacer un programa que impacte visual y funcionalmente. El trabajo se entrega el lunes 6 de junio a las 7:00am. El mejor trabajo, exenta el examen del lunes 6 de junio a las 9:00am.
+
+Evidencia de la actividad es un reporte en github paso a paso de los códigos y conexiones empleadas.
